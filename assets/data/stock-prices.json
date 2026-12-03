@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-02T10:46:16.228380+00:00",
-  "updated_timestamp": 1796208376,
+  "updated_at": "2026-12-03T12:55:42.622875+00:00",
+  "updated_timestamp": 1796302542,
   "count": 24,
   "prices": {
-    "AAPL": 354.0,
-    "MSTR": 79.55,
+    "AAPL": 350.95,
+    "MSTR": 83.97,
     "PLTR": 180.55,
-    "HOOD": 73.83,
-    "HIMS": 15.51,
+    "HOOD": 75.42,
+    "HIMS": 15.16,
     "BABA": 88.55,
     "MARA": 6.17,
-    "CZR": 29.37,
+    "CZR": 29.27,
     "OSCR": 25.17,
     "SOFI": 13.85,
-    "NVDA": 156.67,
-    "MSFT": 475.46,
-    "TSLA": 424.46,
-    "GOOGL": 295.16,
+    "NVDA": 151.72,
+    "MSFT": 476.54,
+    "TSLA": 424.59,
+    "GOOGL": 291.63,
     "META": 647.97,
     "AMD": 463.7,
-    "INTC": 59.2,
-    "SPY": 739.05,
-    "QQQ": 670.01,
-    "NFLX": 61.02,
-    "NOW": 90.58,
-    "AMZN": 262.48,
-    "COIN": 103.91,
-    "SMCI": 25.62
+    "INTC": 60.5,
+    "SPY": 738.86,
+    "QQQ": 666.26,
+    "NFLX": 60.2,
+    "NOW": 90.04,
+    "AMZN": 262.47,
+    "COIN": 108.1,
+    "SMCI": 25.58
   },
   "details": {
     "AAPL": {
-      "price": 354.0,
-      "previousClose": 358.54,
-      "change": -4.54,
-      "changePercent": -1.27
+      "price": 350.95,
+      "previousClose": 351.19,
+      "change": -0.24,
+      "changePercent": -0.07
     },
     "MSTR": {
-      "price": 79.55,
-      "previousClose": 81.62,
-      "change": -2.07,
-      "changePercent": -2.54
+      "price": 83.97,
+      "previousClose": 85.39,
+      "change": -1.42,
+      "changePercent": -1.66
     },
     "PLTR": {
       "price": 180.55,
@@ -48,16 +48,16 @@
       "changePercent": 7.22
     },
     "HOOD": {
-      "price": 73.83,
-      "previousClose": 69.31,
-      "change": 4.52,
-      "changePercent": 6.52
+      "price": 75.42,
+      "previousClose": 73.83,
+      "change": 1.59,
+      "changePercent": 2.15
     },
     "HIMS": {
-      "price": 15.51,
-      "previousClose": 15.42,
-      "change": 0.09,
-      "changePercent": 0.58
+      "price": 15.16,
+      "previousClose": 15.51,
+      "change": -0.35,
+      "changePercent": -2.26
     },
     "BABA": {
       "price": 88.55,
@@ -72,10 +72,10 @@
       "changePercent": 6.93
     },
     "CZR": {
-      "price": 29.37,
-      "previousClose": 29.39,
-      "change": -0.02,
-      "changePercent": -0.07
+      "price": 29.27,
+      "previousClose": 29.32,
+      "change": -0.05,
+      "changePercent": -0.17
     },
     "OSCR": {
       "price": 25.17,
@@ -90,28 +90,28 @@
       "changePercent": 2.74
     },
     "NVDA": {
-      "price": 156.67,
-      "previousClose": 152.55,
-      "change": 4.12,
-      "changePercent": 2.7
+      "price": 151.72,
+      "previousClose": 156.42,
+      "change": -4.7,
+      "changePercent": -3.0
     },
     "MSFT": {
-      "price": 475.46,
-      "previousClose": 487.2,
-      "change": -11.74,
-      "changePercent": -2.41
+      "price": 476.54,
+      "previousClose": 475.46,
+      "change": 1.08,
+      "changePercent": 0.23
     },
     "TSLA": {
-      "price": 424.46,
-      "previousClose": 413.73,
-      "change": 10.73,
-      "changePercent": 2.59
+      "price": 424.59,
+      "previousClose": 424.46,
+      "change": 0.13,
+      "changePercent": 0.03
     },
     "GOOGL": {
-      "price": 295.16,
-      "previousClose": 274.96,
-      "change": 20.2,
-      "changePercent": 7.35
+      "price": 291.63,
+      "previousClose": 299.98,
+      "change": -8.35,
+      "changePercent": -2.78
     },
     "META": {
       "price": 647.97,
@@ -126,52 +126,52 @@
       "changePercent": 8.4
     },
     "INTC": {
-      "price": 59.2,
-      "previousClose": 57.4,
-      "change": 1.8,
-      "changePercent": 3.14
+      "price": 60.5,
+      "previousClose": 62.54,
+      "change": -2.04,
+      "changePercent": -3.26
     },
     "SPY": {
-      "price": 739.05,
-      "previousClose": 732.92,
-      "change": 6.13,
-      "changePercent": 0.84
+      "price": 738.86,
+      "previousClose": 739.05,
+      "change": -0.19,
+      "changePercent": -0.03
     },
     "QQQ": {
-      "price": 670.01,
-      "previousClose": 658.15,
-      "change": 11.86,
-      "changePercent": 1.8
+      "price": 666.26,
+      "previousClose": 670.12,
+      "change": -3.86,
+      "changePercent": -0.58
     },
     "NFLX": {
-      "price": 61.02,
-      "previousClose": 61.58,
-      "change": -0.56,
-      "changePercent": -0.91
+      "price": 60.2,
+      "previousClose": 61.02,
+      "change": -0.82,
+      "changePercent": -1.34
     },
     "NOW": {
-      "price": 90.58,
-      "previousClose": 90.68,
-      "change": -0.1,
-      "changePercent": -0.11
+      "price": 90.04,
+      "previousClose": 90.58,
+      "change": -0.54,
+      "changePercent": -0.6
     },
     "AMZN": {
-      "price": 262.48,
-      "previousClose": 258.74,
-      "change": 3.74,
-      "changePercent": 1.45
+      "price": 262.47,
+      "previousClose": 262.48,
+      "change": -0.01,
+      "changePercent": -0.0
     },
     "COIN": {
-      "price": 103.91,
-      "previousClose": 107.04,
-      "change": -3.13,
-      "changePercent": -2.92
+      "price": 108.1,
+      "previousClose": 109.59,
+      "change": -1.49,
+      "changePercent": -1.36
     },
     "SMCI": {
-      "price": 25.62,
-      "previousClose": 23.78,
-      "change": 1.84,
-      "changePercent": 7.74
+      "price": 25.58,
+      "previousClose": 25.62,
+      "change": -0.04,
+      "changePercent": -0.16
     }
   }
 }

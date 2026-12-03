@@ -399,7 +399,10 @@ body:has(.stock-container) .page-content .wrapper {
 .stock-table {
   width: 100%;
   min-width: 780px;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: none;
+  margin-bottom: 0;
   font-size: 0.875rem;
   text-align: center;
   table-layout: auto;
@@ -413,6 +416,15 @@ body:has(.stock-container) .page-content .wrapper {
   box-sizing: border-box;
   text-align: center;
   white-space: nowrap;
+  border-top: none;
+  border-left: none;
+  border-right: 1px solid #e8e8e8;
+  border-bottom: 1px solid var(--apple-border);
+}
+
+.stock-table th:last-child,
+.stock-table td:last-child {
+  border-right: none;
 }
 
 .stock-table th {
@@ -444,16 +456,27 @@ body:has(.stock-container) .page-content .wrapper {
 /* Main stock row */
 .stock-main-row {
   cursor: pointer;
-  border-bottom: 1px solid var(--apple-border);
   transition: background-color 0.15s ease;
 }
 
-.stock-main-row:hover {
+.stock-table tbody tr.stock-main-row {
+  background-color: #ffffff;
+}
+
+.stock-table tbody tr.stock-main-row:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+.stock-table tbody tr.stock-main-row.is-expanded {
+  background-color: #f8f8fa;
+}
+
+.stock-table tbody tr.stock-main-row:hover {
   background-color: var(--apple-bg-subtle);
 }
 
-.stock-main-row.is-expanded {
-  background-color: #f8f8fa;
+.stock-table tbody tr:last-child td {
+  border-bottom: none;
 }
 
 /* Ticker Label */
@@ -489,7 +512,10 @@ body:has(.stock-container) .page-content .wrapper {
 .stock-detail-row {
   display: none;
   background-color: #fbfbfd;
-  border-bottom: 1px solid var(--apple-border);
+}
+
+.stock-table tbody tr.stock-detail-row {
+  background-color: #fbfbfd;
 }
 
 .stock-detail-row.is-open {
@@ -607,13 +633,56 @@ body:has(.stock-container) .page-content .wrapper {
 .stock-table tfoot tr {
   background: #fafafc;
   font-weight: 700;
-  border-top: 1px solid var(--apple-border-strong);
 }
 
 .stock-table tfoot td {
   padding: 14px 12px;
   font-size: 0.9rem;
   color: var(--apple-black);
+  background: #fafafc;
+  border-top: 1px solid var(--apple-border-strong);
+  border-bottom: none;
+}
+
+/* Sticky Symbol Column (stays pinned on left while other columns scroll) */
+.stock-table thead th:first-child,
+.stock-table tbody tr.stock-main-row > td:first-child,
+.stock-table tfoot tr > td:first-child {
+  position: -webkit-sticky;
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  border-right: 1px solid #e2e2e7;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.stock-table thead th:first-child,
+.stock-table tfoot tr > td:first-child {
+  z-index: 3;
+  background-color: #fafafc;
+}
+
+.stock-table tbody tr.stock-main-row > td:first-child {
+  background-color: #ffffff;
+}
+
+.stock-table tbody tr.stock-main-row:nth-child(even) > td:first-child {
+  background-color: #f7f7f7;
+}
+
+.stock-table tbody tr.stock-main-row.is-expanded > td:first-child {
+  background-color: #f8f8fa;
+}
+
+.stock-table tbody tr.stock-main-row:hover > td:first-child {
+  background-color: var(--apple-bg-subtle);
+}
+
+.stock-table-card.is-scrolled .stock-table thead th:first-child,
+.stock-table-card.is-scrolled .stock-table tbody tr.stock-main-row > td:first-child,
+.stock-table-card.is-scrolled .stock-table tfoot tr > td:first-child {
+  border-right-color: rgba(0, 0, 0, 0.14);
+  box-shadow: 6px 0 6px -6px rgba(0, 0, 0, 0.22);
 }
 
 /* Portfolio % pill */

@@ -1349,10 +1349,19 @@ function initTableDragScroll() {
     isDown = false;
     setTimeout(() => {
       slider.classList.remove("is-dragging");
+      hasMoved = false;
     }, 50);
   };
 
   window.addEventListener("mouseup", stopDrag);
+
+  const updateScrollState = () => {
+    slider.classList.toggle("is-scrolled", slider.scrollLeft > 2);
+  };
+
+  slider.addEventListener("scroll", updateScrollState, { passive: true });
+  window.addEventListener("resize", updateScrollState, { passive: true });
+  updateScrollState();
 
   // Prevent accidental row expansion click if the user was dragging
   slider.addEventListener("click", (e) => {

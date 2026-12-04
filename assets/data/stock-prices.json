@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-03T23:59:55.975058+00:00",
-  "updated_timestamp": 1796342395,
+  "updated_at": "2026-12-04T08:13:14.908835+00:00",
+  "updated_timestamp": 1796371994,
   "count": 24,
   "prices": {
     "AAPL": 350.95,
     "MSTR": 70.96,
-    "PLTR": 180.55,
+    "PLTR": 181.77,
     "HOOD": 73.2,
     "HIMS": 15.39,
     "BABA": 87.26,
-    "MARA": 6.17,
+    "MARA": 5.82,
     "CZR": 29.25,
     "OSCR": 25.64,
     "SOFI": 13.48,
@@ -17,14 +17,14 @@
     "MSFT": 467.11,
     "TSLA": 424.76,
     "GOOGL": 291.71,
-    "META": 647.97,
+    "META": 627.51,
     "AMD": 490.43,
     "INTC": 63.06,
     "SPY": 738.86,
-    "QQQ": 666.26,
+    "QQQ": 672.16,
     "NFLX": 60.2,
     "NOW": 87.75,
-    "AMZN": 262.47,
+    "AMZN": 258.78,
     "COIN": 97.38,
     "SMCI": 25.93
   },
@@ -42,10 +42,10 @@
       "changePercent": -15.49
     },
     "PLTR": {
-      "price": 180.55,
-      "previousClose": 168.39,
-      "change": 12.16,
-      "changePercent": 7.22
+      "price": 181.77,
+      "previousClose": 183.84,
+      "change": -2.07,
+      "changePercent": -1.13
     },
     "HOOD": {
       "price": 73.2,
@@ -66,10 +66,10 @@
       "changePercent": -1.11
     },
     "MARA": {
-      "price": 6.17,
-      "previousClose": 5.77,
-      "change": 0.4,
-      "changePercent": 6.93
+      "price": 5.82,
+      "previousClose": 6.39,
+      "change": -0.57,
+      "changePercent": -8.92
     },
     "CZR": {
       "price": 29.25,
@@ -114,10 +114,10 @@
       "changePercent": 0.03
     },
     "META": {
-      "price": 647.97,
-      "previousClose": 633.47,
-      "change": 14.5,
-      "changePercent": 2.29
+      "price": 627.51,
+      "previousClose": 646.3,
+      "change": -18.79,
+      "changePercent": -2.91
     },
     "AMD": {
       "price": 490.43,
@@ -138,10 +138,10 @@
       "changePercent": -0.03
     },
     "QQQ": {
-      "price": 666.26,
-      "previousClose": 670.12,
-      "change": -3.86,
-      "changePercent": -0.58
+      "price": 672.16,
+      "previousClose": 666.26,
+      "change": 5.9,
+      "changePercent": 0.89
     },
     "NFLX": {
       "price": 60.2,
@@ -156,10 +156,10 @@
       "changePercent": -2.54
     },
     "AMZN": {
-      "price": 262.47,
-      "previousClose": 262.48,
-      "change": -0.01,
-      "changePercent": -0.0
+      "price": 258.78,
+      "previousClose": 262.47,
+      "change": -3.69,
+      "changePercent": -1.41
     },
     "COIN": {
       "price": 97.38,

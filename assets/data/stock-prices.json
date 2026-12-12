@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T07:51:08.335195+00:00",
-  "updated_timestamp": 1797061868,
+  "updated_at": "2026-12-12T23:25:56.388063+00:00",
+  "updated_timestamp": 1797117956,
   "count": 24,
   "prices": {
-    "AAPL": 339.61,
+    "AAPL": 338.65,
     "MSTR": 60.16,
     "PLTR": 179.83,
     "HOOD": 67.13,
     "HIMS": 12.91,
-    "BABA": 87.6,
+    "BABA": 87.22,
     "MARA": 4.64,
-    "CZR": 29.45,
+    "CZR": 29.37,
     "OSCR": 23.98,
     "SOFI": 12.74,
     "NVDA": 127.53,
     "MSFT": 439.91,
     "TSLA": 349.17,
     "GOOGL": 268.85,
-    "META": 649.34,
+    "META": 687.34,
     "AMD": 420.28,
-    "INTC": 54.23,
+    "INTC": 54.65,
     "SPY": 705.29,
     "QQQ": 640.57,
     "NFLX": 61.89,
@@ -30,10 +30,10 @@
   },
   "details": {
     "AAPL": {
-      "price": 339.61,
+      "price": 338.65,
       "previousClose": 341.43,
-      "change": -1.82,
-      "changePercent": -0.53
+      "change": -2.78,
+      "changePercent": -0.81
     },
     "MSTR": {
       "price": 60.16,
@@ -60,10 +60,10 @@
       "changePercent": -3.08
     },
     "BABA": {
-      "price": 87.6,
+      "price": 87.22,
       "previousClose": 85.29,
-      "change": 2.31,
-      "changePercent": 2.71
+      "change": 1.93,
+      "changePercent": 2.26
     },
     "MARA": {
       "price": 4.64,
@@ -72,10 +72,10 @@
       "changePercent": -8.66
     },
     "CZR": {
-      "price": 29.45,
+      "price": 29.37,
       "previousClose": 29.42,
-      "change": 0.03,
-      "changePercent": 0.1
+      "change": -0.05,
+      "changePercent": -0.17
     },
     "OSCR": {
       "price": 23.98,
@@ -114,10 +114,10 @@
       "changePercent": -1.15
     },
     "META": {
-      "price": 649.34,
-      "previousClose": 651.17,
-      "change": -1.83,
-      "changePercent": -0.28
+      "price": 687.34,
+      "previousClose": 649.34,
+      "change": 38.0,
+      "changePercent": 5.85
     },
     "AMD": {
       "price": 420.28,
@@ -126,10 +126,10 @@
       "changePercent": 3.15
     },
     "INTC": {
-      "price": 54.23,
+      "price": 54.65,
       "previousClose": 53.28,
-      "change": 0.95,
-      "changePercent": 1.78
+      "change": 1.37,
+      "changePercent": 2.57
     },
     "SPY": {
       "price": 705.29,

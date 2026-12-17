@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T23:25:03.060828+00:00",
-  "updated_timestamp": 1797463503,
+  "updated_at": "2026-12-17T03:22:21.111669+00:00",
+  "updated_timestamp": 1797477741,
   "count": 24,
   "prices": {
     "AAPL": 326.57,
@@ -13,19 +13,19 @@
     "CZR": 29.36,
     "OSCR": 24.06,
     "SOFI": 11.98,
-    "NVDA": 119.22,
+    "NVDA": 123.28,
     "MSFT": 422.29,
     "TSLA": 363.56,
     "GOOGL": 266.0,
     "META": 677.91,
-    "AMD": 440.0,
+    "AMD": 454.45,
     "INTC": 53.65,
-    "SPY": 693.04,
+    "SPY": 696.15,
     "QQQ": 626.53,
     "NFLX": 59.6,
-    "NOW": 75.08,
+    "NOW": 75.91,
     "AMZN": 250.29,
-    "COIN": 90.3,
+    "COIN": 86.57,
     "SMCI": 23.04
   },
   "details": {
@@ -90,10 +90,10 @@
       "changePercent": -0.5
     },
     "NVDA": {
-      "price": 119.22,
-      "previousClose": 123.62,
-      "change": -4.4,
-      "changePercent": -3.56
+      "price": 123.28,
+      "previousClose": 119.22,
+      "change": 4.06,
+      "changePercent": 3.41
     },
     "MSFT": {
       "price": 422.29,
@@ -120,10 +120,10 @@
       "changePercent": 3.07
     },
     "AMD": {
-      "price": 440.0,
+      "price": 454.45,
       "previousClose": 415.79,
-      "change": 24.21,
-      "changePercent": 5.82
+      "change": 38.66,
+      "changePercent": 9.3
     },
     "INTC": {
       "price": 53.65,
@@ -132,10 +132,10 @@
       "changePercent": 4.54
     },
     "SPY": {
-      "price": 693.04,
+      "price": 696.15,
       "previousClose": 688.57,
-      "change": 4.47,
-      "changePercent": 0.65
+      "change": 7.58,
+      "changePercent": 1.1
     },
     "QQQ": {
       "price": 626.53,
@@ -150,10 +150,10 @@
       "changePercent": 1.76
     },
     "NOW": {
-      "price": 75.08,
+      "price": 75.91,
       "previousClose": 77.27,
-      "change": -2.19,
-      "changePercent": -2.83
+      "change": -1.36,
+      "changePercent": -1.76
     },
     "AMZN": {
       "price": 250.29,
@@ -162,10 +162,10 @@
       "changePercent": -0.23
     },
     "COIN": {
-      "price": 90.3,
-      "previousClose": 94.69,
-      "change": -4.39,
-      "changePercent": -4.64
+      "price": 86.57,
+      "previousClose": 90.3,
+      "change": -3.73,
+      "changePercent": -4.13
     },
     "SMCI": {
       "price": 23.04,

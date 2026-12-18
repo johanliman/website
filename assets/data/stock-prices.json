@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T02:49:29.474892+00:00",
-  "updated_timestamp": 1797562169,
+  "updated_at": "2026-12-18T08:53:00.381706+00:00",
+  "updated_timestamp": 1797583980,
   "count": 24,
   "prices": {
     "AAPL": 328.73,
     "MSTR": 58.8,
     "PLTR": 194.8,
-    "HOOD": 71.57,
+    "HOOD": 72.43,
     "HIMS": 12.99,
     "BABA": 83.58,
     "MARA": 4.7,
@@ -26,7 +26,7 @@
     "NOW": 79.14,
     "AMZN": 259.43,
     "COIN": 92.87,
-    "SMCI": 24.66
+    "SMCI": 25.44
   },
   "details": {
     "AAPL": {
@@ -48,10 +48,10 @@
       "changePercent": 6.47
     },
     "HOOD": {
-      "price": 71.57,
+      "price": 72.43,
       "previousClose": 64.6,
-      "change": 6.97,
-      "changePercent": 10.79
+      "change": 7.83,
+      "changePercent": 12.12
     },
     "HIMS": {
       "price": 12.99,
@@ -168,10 +168,10 @@
       "changePercent": 7.28
     },
     "SMCI": {
-      "price": 24.66,
+      "price": 25.44,
       "previousClose": 23.04,
-      "change": 1.62,
-      "changePercent": 7.03
+      "change": 2.4,
+      "changePercent": 10.42
     }
   }
 }

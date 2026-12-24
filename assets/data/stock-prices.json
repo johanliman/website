@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T06:51:47.365812+00:00",
-  "updated_timestamp": 1798095107,
+  "updated_at": "2026-12-24T14:28:45.921662+00:00",
+  "updated_timestamp": 1798122525,
   "count": 24,
   "prices": {
     "AAPL": 342.43,
@@ -16,7 +16,7 @@
     "NVDA": 140.81,
     "MSFT": 460.21,
     "TSLA": 394.02,
-    "GOOGL": 289.07,
+    "GOOGL": 289.42,
     "META": 730.22,
     "AMD": 487.62,
     "INTC": 58.0,
@@ -108,10 +108,10 @@
       "changePercent": 0.47
     },
     "GOOGL": {
-      "price": 289.07,
+      "price": 289.42,
       "previousClose": 289.92,
-      "change": -0.85,
-      "changePercent": -0.29
+      "change": -0.5,
+      "changePercent": -0.17
     },
     "META": {
       "price": 730.22,

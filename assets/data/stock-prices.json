@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-29T21:59:18.201711+00:00",
-  "updated_timestamp": 1798581558,
+  "updated_at": "2026-12-30T02:25:12.686835+00:00",
+  "updated_timestamp": 1798597512,
   "count": 24,
   "prices": {
     "AAPL": 343.4,
     "MSTR": 62.61,
-    "PLTR": 209.49,
+    "PLTR": 208.53,
     "HOOD": 72.07,
     "HIMS": 12.6,
     "BABA": 81.68,
-    "MARA": 4.88,
-    "CZR": 29.8,
+    "MARA": 4.74,
+    "CZR": 29.87,
     "OSCR": 25.58,
-    "SOFI": 13.0,
+    "SOFI": 12.78,
     "NVDA": 140.11,
     "MSFT": 461.84,
     "TSLA": 384.24,
-    "GOOGL": 286.15,
+    "GOOGL": 285.55,
     "META": 722.07,
     "AMD": 476.95,
     "INTC": 57.5,
@@ -42,10 +42,10 @@
       "changePercent": -1.56
     },
     "PLTR": {
-      "price": 209.49,
+      "price": 208.53,
       "previousClose": 206.82,
-      "change": 2.67,
-      "changePercent": 1.29
+      "change": 1.71,
+      "changePercent": 0.83
     },
     "HOOD": {
       "price": 72.07,
@@ -66,16 +66,16 @@
       "changePercent": -1.9
     },
     "MARA": {
-      "price": 4.88,
+      "price": 4.74,
       "previousClose": 4.95,
-      "change": -0.07,
-      "changePercent": -1.41
+      "change": -0.21,
+      "changePercent": -4.24
     },
     "CZR": {
-      "price": 29.8,
+      "price": 29.87,
       "previousClose": 29.82,
-      "change": -0.02,
-      "changePercent": -0.07
+      "change": 0.05,
+      "changePercent": 0.17
     },
     "OSCR": {
       "price": 25.58,
@@ -84,10 +84,10 @@
       "changePercent": -0.12
     },
     "SOFI": {
-      "price": 13.0,
+      "price": 12.78,
       "previousClose": 13.15,
-      "change": -0.15,
-      "changePercent": -1.14
+      "change": -0.37,
+      "changePercent": -2.81
     },
     "NVDA": {
       "price": 140.11,
@@ -108,10 +108,10 @@
       "changePercent": -0.41
     },
     "GOOGL": {
-      "price": 286.15,
+      "price": 285.55,
       "previousClose": 290.16,
-      "change": -4.01,
-      "changePercent": -1.38
+      "change": -4.61,
+      "changePercent": -1.59
     },
     "META": {
       "price": 722.07,

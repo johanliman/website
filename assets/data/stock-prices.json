@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-01T03:54:14.719521+00:00",
-  "updated_timestamp": 1798775654,
+  "updated_at": "2027-01-01T11:55:11.832294+00:00",
+  "updated_timestamp": 1798804511,
   "count": 24,
   "prices": {
     "AAPL": 337.33,
-    "MSTR": 62.42,
+    "MSTR": 64.1,
     "PLTR": 210.54,
     "HOOD": 69.96,
     "HIMS": 12.0,
     "BABA": 82.19,
     "MARA": 4.46,
     "CZR": 29.76,
-    "OSCR": 24.38,
+    "OSCR": 24.11,
     "SOFI": 12.65,
-    "NVDA": 136.67,
+    "NVDA": 134.85,
     "MSFT": 457.31,
     "TSLA": 389.99,
     "GOOGL": 281.25,
@@ -36,10 +36,10 @@
       "changePercent": -0.78
     },
     "MSTR": {
-      "price": 62.42,
-      "previousClose": 62.61,
-      "change": -0.19,
-      "changePercent": -0.3
+      "price": 64.1,
+      "previousClose": 62.42,
+      "change": 1.68,
+      "changePercent": 2.69
     },
     "PLTR": {
       "price": 210.54,
@@ -78,10 +78,10 @@
       "changePercent": 0.1
     },
     "OSCR": {
-      "price": 24.38,
-      "previousClose": 25.58,
-      "change": -1.2,
-      "changePercent": -4.69
+      "price": 24.11,
+      "previousClose": 24.38,
+      "change": -0.27,
+      "changePercent": -1.11
     },
     "SOFI": {
       "price": 12.65,
@@ -90,10 +90,10 @@
       "changePercent": -0.39
     },
     "NVDA": {
-      "price": 136.67,
-      "previousClose": 140.11,
-      "change": -3.44,
-      "changePercent": -2.46
+      "price": 134.85,
+      "previousClose": 136.67,
+      "change": -1.82,
+      "changePercent": -1.33
     },
     "MSFT": {
       "price": 457.31,
